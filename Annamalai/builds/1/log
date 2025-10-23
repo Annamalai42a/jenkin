@@ -1,0 +1,12 @@
+Started by user [8mha:////4Jj8FzHYk55dgKHVUPmkk6ishsd1ivU9Lc31y3j92p/eAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzWEgZu/dLi1CL9xJTczDwAj6GcLcAAAAA=[0madmin
+Running as SYSTEM
+Building in workspace C:\ProgramData\Jenkins\.jenkins\workspace\Annamalai
+[WS-CLEANUP] Deleting project workspace...
+[WS-CLEANUP] Deferred wipeout is used...
+[Annamalai] $ cmd /c call C:\Windows\TEMP\jenkins381713392165282740.bat
+
+C:\ProgramData\Jenkins\.jenkins\workspace\Annamalai>echo Hello from batch script 
+Hello from batch script
+
+C:\ProgramData\Jenkins\.jenkins\workspace\Annamalai>exit 0 
+Finished: SUCCESS

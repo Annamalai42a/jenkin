@@ -1,0 +1,39 @@
+Started by user [8mha:////4Jj8FzHYk55dgKHVUPmkk6ishsd1ivU9Lc31y3j92p/eAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzWEgZu/dLi1CL9xJTczDwAj6GcLcAAAAA=[0madmin
+Running as SYSTEM
+Building in workspace C:\ProgramData\Jenkins\.jenkins\workspace\das
+[WS-CLEANUP] Deleting project workspace...
+[WS-CLEANUP] Deferred wipeout is used...
+[das] $ cmd /c call C:\Windows\TEMP\jenkins16566130505541293528.bat
+
+C:\ProgramData\Jenkins\.jenkins\workspace\das>echo Starting Windows batch build 
+Starting Windows batch build
+
+C:\ProgramData\Jenkins\.jenkins\workspace\das>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 62BD-7B5F
+
+ Directory of C:\ProgramData\Jenkins\.jenkins\workspace\das
+
+15-10-2025  15:30    <DIR>          .
+15-10-2025  15:30    <DIR>          ..
+               0 File(s)              0 bytes
+               2 Dir(s)  57,817,387,008 bytes free
+
+C:\ProgramData\Jenkins\.jenkins\workspace\das>echo Running batch script... 
+Running batch script...
+
+C:\ProgramData\Jenkins\.jenkins\workspace\das>call build.bat 
+'build.bat' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\ProgramData\Jenkins\.jenkins\workspace\das>if 1 NEQ 0 (
+echo Batch script failed!  
+ exit /b 1 
+) 
+Batch script failed!
+Build step 'Execute Windows batch command' marked build as failure
+Archiving artifacts
+Recording test results
+ERROR: Step ‘Publish JUnit test result report’ failed: No test report files were found. Configuration error?
+An attempt to send an e-mail to empty list of recipients, ignored.
+Finished: FAILURE
